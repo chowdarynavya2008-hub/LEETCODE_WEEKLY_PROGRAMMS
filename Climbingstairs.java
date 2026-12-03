@@ -4,8 +4,8 @@ class Solution {
             return n;
         }
         
-        int prev1 = 2; // Ways to reach step 2
-        int prev2 = 1; // Ways to reach step 1
+        int prev1 = 2; 
+        int prev2 = 1; 
         
         for (int i = 3; i <= n; i++) {
             int current = prev1 + prev2;

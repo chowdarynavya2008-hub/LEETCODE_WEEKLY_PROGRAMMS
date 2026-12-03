@@ -3,7 +3,6 @@ import java.util.List;
 
 class Solution {
     public List<Integer> findDisappearedNumbers(int[] nums) {
-        // Mark each number's corresponding index as negative to record its presence
         for (int i = 0; i < nums.length; i++) {
             int index = Math.abs(nums[i]) - 1;
             if (nums[index] > 0) {
@@ -13,7 +12,6 @@ class Solution {
         
         List<Integer> missing = new ArrayList<>();
         
-        // Any index still holding a positive value corresponds to a missing number
         for (int i = 0; i < nums.length; i++) {
             if (nums[i] > 0) {
                 missing.add(i + 1);
